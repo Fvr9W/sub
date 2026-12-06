@@ -1,5 +1,5 @@
 # AI中转站,官网不能上但是 API 可以走CN
-DOMAIN,api.congmingai.com
+#DOMAIN,api.congmingai.com
 DOMAIN,api.sourcesdata.com
 DOMAIN,api.asxs.top
 DOMAIN,api-slb.jiji.cc
@@ -22,7 +22,7 @@ DOMAIN-SUFFIX,axis.yoga
 DOMAIN-SUFFIX,bling.work
 DOMAIN-SUFFIX,blueroy.site
 DOMAIN-SUFFIX,botcf.com
-DOMAIN-SUFFIX,congmingai.com
+#DOMAIN-SUFFIX,congmingai.com
 DOMAIN-SUFFIX,cc-vibe.com
 DOMAIN-SUFFIX,centos.hk
 DOMAIN-SUFFIX,chatgpt.edu.rs
