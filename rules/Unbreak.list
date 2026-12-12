@@ -18,6 +18,11 @@ IP-CIDR6,fd00::/8,no-resolve
 # > 授时中心
 DOMAIN,pool.ntp.org
 DOMAIN,ntp.ntsc.ac.cn
+# > 反代
+# huggingface 的反代
+DOMAIN-SUFFIX,hf-mirror.com
+# 反代的下载地址虽然是国外但是直连下载很快
+DOMAIN-SUFFIX,cas-bridge.xethub.hf.co
 # > Router managed 路由器管理域名
 DOMAIN,instant.arubanetworks.com
 DOMAIN,setmeup.arubanetworks.com
