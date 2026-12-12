@@ -363,7 +363,7 @@ http-request https?:\/\/.*\.iqiyi\.com\/.*authcookie= script-path=https://raw.gi
 {% if request.target == "loon" %}
 
 [General]
-#!date = 2026-8-9
+#!date = 2026-12-12
 # IPV6 启动与否
 ip-mode = ipv4-only
 ipv6-vif = off
@@ -544,12 +544,12 @@ iosapps.itunes.apple.com = iosapps.itunes.apple.com.download.ks-cdn.com
 http://script.hub/file/_start_/https://raw.githubusercontent.com/Fvr9W/sub/master/rules/Unlock.qxrewrite/_end_/Unlock.plugin?type=qx-rewrite&target=loon-plugin, tag=「合集1」会员破解, enabled = true
 http://script.hub/file/_start_/https://raw.githubusercontent.com/yqc007/QuantumultX/master/LightBeautyCamCrack.js/_end_/LightBeautyCamCrack.plugin?type=qx-rewrite&target=loon-plugin, tag=「轻颜相机5.2.1」会员破解, enabled = false
 https://raw.githubusercontent.com/Keywos/rule/main/loon/TikTok.plugin, policy = GlobalMedia, tag=「TikTok」解锁区域, enabled = false
-https://raw.githubusercontent.com/app2smile/rules/master/plugin/spotify.plugin, tag=「Spotify」解锁, enabled = true
+https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Spotify.lpx, tag=「Spotify」解锁, enabled = true
 https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/Polarr.js, tag=「泼辣修图」解锁, enabled = true
 # 功能增强
-https://github.com/BiliUniverse/Enhanced/releases/latest/download/BiliBili.Enhanced.plugin, tag=自定义「哔哩哔哩粉白」主界面, enabled = true
-https://github.com/BiliUniverse/Global/releases/latest/download/BiliBili.Global.plugin, tag=自动化「哔哩哔哩粉白」线路及全区搜索, enabled = true
-https://github.com/BiliUniverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin, tag=重定向「哔哩哔哩」线路, enabled = true
+https://github.com/Biliverse/Enhanced/releases/latest/download/BiliBili.Enhanced.plugin, tag=自定义「哔哩哔哩粉白」主界面, enabled = true
+https://github.com/Biliverse/Global/releases/latest/download/BiliBili.Global.plugin, tag=自动化「哔哩哔哩粉白」线路及全区搜索, enabled = true
+https://github.com/Biliverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin, tag=重定向「哔哩哔哩」线路, enabled = true
 https://github.com/DualSubs/Universal/releases/latest/download/DualSubs.Universal.plugin, tag=「流媒体平台」字幕增强及双语模块, enabled = true
 https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.plugin, tag=「Spotify」歌词增强及双语模块, enabled = true
 https://kelee.one/Tool/Loon/Lpx/Google.lpx, tag=「Google」重定向, enabled = false
@@ -576,6 +576,7 @@ http://script.hub/file/_start_/https://raw.githubusercontent.com/Fvr9W/sub/maste
 https://raw.githubusercontent.com/RuCu6/Loon/main/Plugins/myblockads.plugin, tag=「合集2」去广告, enabled = false
 https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, tag=「合集3」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx, tag=「合集4」去广告, enabled = true
+https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Badoo.lpx, tag=「合集5」去广告, enabled = true
 # 去广告单独
 https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx, tag=「12306」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/Aiinquiry_remove_ads.lpx, tag=「爱企查」去广告, enabled = true
@@ -622,11 +623,11 @@ https://kelee.one/Tool/Loon/Lpx/YY_Voice_remove_ads.lpx, tag=「YY」去广告, 
 https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx, tag=「知乎」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/ValorantBible_remove_ads.lpx, tag=「掌上瓦」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/LOL_Bible_remove_ads.lpx, tag=「掌上撸」去广告, enabled = true
-https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/XWebAds.plugin, tag=「X」网页版去广告, enabled = true
+https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/X.lpx, tag=「X」网页版去广告, enabled = true
 # 视频网站
 https://kelee.one/Tool/Loon/Lpx/YouTube_remove_ads.lpx, tag=「YouTube」去广告, enabled = true
 https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.plugin, tag=「YouTube」字幕增强及双语模块, enabled = true
-https://github.com/BiliUniverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin, tag=「哔哩哔哩粉白」去广告, enabled = true
+https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin, tag=「哔哩哔哩粉白」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/iQiYi_Video_remove_ads.lpx, tag=「爱奇艺」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/Tencent_Video_remove_ads.lpx, tag=「腾讯视频」去广告, enabled = false
 https://kelee.one/Tool/Loon/Lpx/MangoTV_remove_ads.lpx, tag=「芒果」去广告, enabled = true
