@@ -3,7 +3,8 @@ DOMAIN-SUFFIX,adoptangelaboradvacotionclwonthorughconfrmcompimentdeseertaltar.or
 DOMAIN-SUFFIX,domainforsub.work
 DOMAIN-SUFFIX,linkcube.dev
 DOMAIN-SUFFIX,adomainforsub.org
-# apple push # https://stash.wiki/faq/ios-push-notifications
+# apple push # https://stash.wiki/faq/ios-push-notifications 
+# loon 需要打开`配置 - 高级配置 - 路由系统服务 - 打开：包含所有网络 和 包含APNS`
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,akadns.net
 DOMAIN-KEYWORD,apple.com.edgekey.net
